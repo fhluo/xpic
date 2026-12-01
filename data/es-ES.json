@@ -1,5 +1,18 @@
 [
   {
+    "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ES-ES7170202449_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4",
+    "start_date": "20261130",
+    "full_start_date": "202611302300",
+    "end_date": "20261201",
+    "id": "OHR.EmperorAntarctica_ES-ES7170202449_UHD.jpg",
+    "copyright": "Pingüinos emperador, Tierra de la Reina Maud, Antártida (© Stefan Christmann/Nature Picture Library)",
+    "copyright_link": "https://www.bing.com/search?q=D%C3%ADa+de+la+Ant%C3%A1rtida&form=hpcapt&filters=HpDate%3a%2220261130_2300%22",
+    "title": "El hogar de los emperadores",
+    "quiz_link": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_EmperorAntarctica%22&FORM=HPQUIZ",
+    "wallpaper": true,
+    "hash": "82b0c1fe03a363c4465766b17cf4a49a"
+  },
+  {
     "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ES-ES0028590333_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4",
     "start_date": "20261129",
     "full_start_date": "202611292300",
@@ -11,6 +24,19 @@
     "quiz_link": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261129_QuiraingSkye%22&FORM=HPQUIZ",
     "wallpaper": true,
     "hash": "5c7987754b4a97034eb1bbd9879ad85d"
+  },
+  {
+    "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ES-ES0028590333_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4",
+    "start_date": "20261129",
+    "full_start_date": "202611292300",
+    "end_date": "20261130",
+    "id": "OHR.QuiraingSkye_ES-ES0028590333_UHD.jpg",
+    "copyright": "El Quiraing, Trotternish, Isla de Skye, Escocia (© Matt Anderson Photography/Getty Images)",
+    "copyright_link": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261129_2300%22",
+    "title": "El paisaje deslizante de Skye",
+    "quiz_link": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261129_QuiraingSkye%22&FORM=HPQUIZ",
+    "wallpaper": true,
+    "hash": "ba659300dfaa7d824e4cee0761c5862f"
   },
   {
     "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_ES-ES6268442520_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4",

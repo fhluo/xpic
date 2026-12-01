@@ -1,5 +1,31 @@
 [
   {
+    "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4",
+    "start_date": "20261201",
+    "full_start_date": "202612010800",
+    "end_date": "20261202",
+    "id": "OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg",
+    "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+    "copyright_link": "https://www.bing.com/search?q=Antarctica+Day&form=hpcapt&filters=HpDate%3a%2220261201_0800%22",
+    "title": "Home of the emperors",
+    "quiz_link": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261201_EmperorAntarctica%22&FORM=HPQUIZ",
+    "wallpaper": true,
+    "hash": "ff9ffaf25b65ffa33c627e42c256e408"
+  },
+  {
+    "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4",
+    "start_date": "20261130",
+    "full_start_date": "202611300800",
+    "end_date": "20261201",
+    "id": "OHR.QuiraingSkye_EN-US6751305839_UHD.jpg",
+    "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)",
+    "copyright_link": "https://www.bing.com/search?q=St+Andrew%27s+Day&form=hpcapt&filters=HpDate%3a%2220261130_0800%22",
+    "title": "Skye's sliding landscape",
+    "quiz_link": "https://www.bing.com/search?q=Bing+homepage+quiz&filters=WQOskey:%22HPQuiz_20261130_QuiraingSkye%22&FORM=HPQUIZ",
+    "wallpaper": true,
+    "hash": "fa120d240a481d8e0821bf24cfc9b28b"
+  },
+  {
     "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&rf=LaDigue_UHD.jpg&pid=hp&w=1920&h=1080&rs=1&c=4",
     "start_date": "20261129",
     "full_start_date": "202611290800",
